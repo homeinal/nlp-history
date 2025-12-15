@@ -1,0 +1,2 @@
+# 2세대 모델 성능 기록
+# Word2Vec + MLP Results

@@ -1,0 +1,21 @@
+# NLP History Project Dependencies
+
+# 공통
+numpy
+pandas
+scikit-learn
+matplotlib
+
+# 1세대: TF-IDF
+# (scikit-learn에 포함)
+
+# 2세대: Word2Vec
+gensim
+
+# 3세대: LSTM
+torch
+torchtext
+
+# 4세대: BERT
+transformers
+datasets
